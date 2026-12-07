@@ -1,6 +1,10 @@
-<h1 align="center"><pre>╦ ╦╔═╗╔═╗╔╦╗  ╔═╗╦ ╦╦
-║║║╠═╣╚═╗║║║══╠╣ ╚╦╝║
-╚╩╝╩ ╩╚═╝╩ ╩  ╚   ╩ ╩</pre></h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/wasm-fyi/.github/raw/main/profile/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/wasm-fyi/.github/raw/main/profile/header-light.svg">
+    <img src="https://github.com/wasm-fyi/.github/raw/main/profile/header-light.svg" alt="wasm.fyi" width="100%">
+  </picture>
+</h1>
 
 <p align="center">
   <a href="https://wasm.fyi">website</a> ·
