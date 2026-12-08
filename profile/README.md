@@ -18,6 +18,15 @@ Hi there! We benchmark the performance of WebAssembly runtimes so you don't have
 
 This is built for the whole wasm community. If you're a runtime author, researcher, or something else, consider leaving an issue [here](https://github.com/wasm-fyi/government/issues) to apply to become a member of this org.
 
+Please feel free to optimize against the public corpora set, though make sure that optimizations aren't corpora-specific and instead, general optimizations exclusively. This helps us keep better results.
+
+To mitigate cheating, we do a few things:
+- Regularly shuffle corpora around
+- Obfuscate corpora with predetermined randomosity
+- Maintain a private set of corpora which also weighs into benchmark results
+
+Hopefully, with these in place, we can achieve fair results. If you do cheat (implement corpora-specific optimizations to fudge numbers), you may be taken down from wasm.fyi
+
 If you'd like to see your runtime, open an issue [here](https://github.com/wasm-fyi/wasm.fyi/issues/new) and I'll do my best to add it.
 
 **Principles**
