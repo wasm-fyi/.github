@@ -30,9 +30,9 @@ Hopefully, with these in place, we can achieve fair results. If you do cheat (im
 If you'd like to see your runtime, open an issue [here](https://github.com/wasm-fyi/wasm.fyi/issues/new) and I'll do my best to add it.
 
 We're also trying to democratize this project! So far, we have:
-- @Robbiepop - author of [wasmi](https://github.com/wasmi-labs/wasmi) interpreter
-- @Spotandjake - maintainer of the [Grain](https://grain-lang.org/) language
-- @JairusSW - author of [wago](https://github.com/wago-org/wagi) runtime
+- [@Robbepop](https://github.com/Robbepop) - author of [wasmi](https://github.com/wasmi-labs/wasmi) interpreter
+- [@Spotandjake](https://github.com/Spotandjake) - maintainer of the [Grain](https://grain-lang.org/) language
+- [@JairusSW](https://github.com/JairusSW) - author of [wago](https://github.com/wago-org/wagi) runtime
 
 If you're interested, please open an issue [here](https://github.com/wasm-fyi/wasm.fyi/issues/new)
 **Principles**
