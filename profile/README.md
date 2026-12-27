@@ -33,7 +33,7 @@ We're also trying to democratize this project! So far, we have:
 - [@Robbepop](https://github.com/Robbepop) - author of [wasmi](https://github.com/wasmi-labs/wasmi) interpreter
 - [@Spotandjake](https://github.com/Spotandjake) - maintainer of the [grain](https://grain-lang.org/) language
 - [@JairusSW](https://github.com/JairusSW) - author of [wago](https://github.com/wago-org/wago) runtime
-- [@ttraenlker](https://github.com/ttraenkler) - author of [js2](https://github.com/loopdive/js2) and founder of [loopdive](https://loopdive.com/)
+- [@ttraenkler](https://github.com/ttraenkler) - author of [js2](https://github.com/loopdive/js2) and founder of [loopdive](https://loopdive.com/)
 
 If you're interested, please open an issue [here](https://github.com/wasm-fyi/wasm.fyi/issues/new)
 **Principles**
